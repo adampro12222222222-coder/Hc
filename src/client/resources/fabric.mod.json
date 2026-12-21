@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "ryuukiclient",
+  "version": "${version}",
+  "name": "RyuukiClient",
+  "description": "RyuukiClient v1.0.0 Fabric Client for Minecraft 1.21.11",
+  "authors": [
+    "Ryuuki"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.ryuuki.client.RyuukiClient"
+    ]
+  },
+  "mixins": [
+    "ryuukiclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.7+1.21.11"
+  }
+}
